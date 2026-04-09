@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIVEROID × Spain — Strategic Partnership Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  /* ─── RESET & BASE ─── */
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  :root {
+    --black:   #0d0d0d;
+    --near:    #1a1a1a;
+    --dark:    #2e2e2e;
+    --mid:     #5a5a5a;
+    --soft:    #8a8a8a;
+    --border:  #d8d8d8;
+    --light:   #f4f4f2;
+    --white:   #ffffff;
+    --ocean:   #0057a8;   /* single accent — deep ocean blue */
+    --ocean-l: #e8f0fa;
+    --phase1:  #0057a8;
+    --phase2:  #007a5e;
+    --phase3:  #b84a00;
+  }
+
+  body {
+    font-family: 'Archivo', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 200;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    height: 60px;
+  }
+  .nav-brand {
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--black);
+  }
+  .nav-brand span { color: var(--ocean); }
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 36px;
+  }
+  .nav-links a {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--soft);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--black); }
+
+  /* ─── SHARED SLIDE STYLES ─── */
+  .slide {
+    min-height: 100vh;
+    padding: 120px 60px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .slide-num {
+    position: absolute;
+    bottom: 40px;
+    right: 60px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    color: var(--border);
+    text-transform: uppercase;
+  }
+
+  /* ─── LABELS ─── */
+  .label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--soft);
+    margin-bottom: 20px;
+  }
+  .label::before {
+    content: '';
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: var(--soft);
+  }
+
+  /* ─── HEADINGS ─── */
+  .h-xl {
+    font-size: clamp(52px, 7vw, 100px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    color: var(--black);
+  }
+  .h-lg {
+    font-size: clamp(40px, 5vw, 68px);
+    font-weight: 800;
+    line-height: 1.0;
+    letter-spacing: -0.025em;
+    color: var(--black);
+  }
+  .h-md {
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--black);
+  }
+
+  .accent { color: var(--ocean); }
+  .muted  { color: var(--soft); }
+
+  /* ─── BODY TEXT ─── */
+  .body-lg {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--mid);
+    font-weight: 300;
+    max-width: 640px;
+  }
+  .body-md {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--mid);
+    font-weight: 300;
+  }
+  .body-sm {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--soft);
+    font-weight: 400;
+  }
+
+  /* ─── GRID HELPERS ─── */
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; }
+  .g4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+
+  /* ─── DIVIDER ─── */
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 40px 0;
+  }
+
+  /* ─── CARDS ─── */
+  .card {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 36px;
+  }
+  .card-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--soft);
+    margin-bottom: 16px;
+  }
+  .card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+  }
+  .card p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--mid);
+    font-weight: 300;
+  }
+
+  /* ─── STAT BLOCK ─── */
+  .stat {
+    border-top: 2px solid var(--black);
+    padding-top: 20px;
+  }
+  .stat-num {
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: var(--black);
+    line-height: 1;
+    display: block;
+    margin-bottom: 8px;
+  }
+  .stat-num.blue { color: var(--ocean); }
+  .stat-label {
+    font-size: 12px;
+    color: var(--soft);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+  }
+
+  /* ─── LIST ─── */
+  .check-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--dark);
+    font-weight: 400;
+  }
+  .check-list li::before {
+    content: '—';
+    color: var(--ocean);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .check-list.green li::before { color: var(--phase2); }
+  .check-list.orange li::before { color: var(--phase3); }
+
+  /* ─── QUOTE ─── */
+  .quote {
+    border-left: 3px solid var(--black);
+    padding: 24px 32px;
+    margin: 40px 0;
+  }
+  .quote p {
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--dark);
+    font-style: italic;
+  }
+  .quote p strong { font-weight: 700; font-style: normal; color: var(--black); }
+  .quote.blue { border-color: var(--ocean); }
+  .quote.blue p { color: var(--ocean); }
+  .quote.blue p strong { color: var(--ocean); }
+
+  /* ─── PHASE BADGE ─── */
+  .phase-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 7px 14px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+  .phase-tag.p1 { background: var(--ocean-l); color: var(--phase1); }
+  .phase-tag.p2 { background: #e6f4ef; color: var(--phase2); }
+  .phase-tag.p3 { background: #fdf0e8; color: var(--phase3); }
+  .phase-tag .dot { width: 6px; height: 6px; border-radius: 50%; }
+  .phase-tag.p1 .dot { background: var(--phase1); }
+  .phase-tag.p2 .dot { background: var(--phase2); }
+  .phase-tag.p3 .dot { background: var(--phase3); }
+
+  /* ─── RESULT BOX ─── */
+  .result {
+    background: var(--light);
+    border-radius: 4px;
+    padding: 28px 32px;
+    margin-top: 28px;
+  }
+  .result h4 {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--soft);
+    margin-bottom: 16px;
+  }
+  .result ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .result li {
+    font-size: 13px;
+    color: var(--dark);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: 400;
+    line-height: 1.55;
+  }
+  .result li::before { content: '↗'; color: var(--ocean); font-weight: 700; flex-shrink: 0; }
+
+  /* ─── HIGHLIGHT BOX ─── */
+  .highlight {
+    background: var(--light);
+    border-radius: 4px;
+    padding: 32px 40px;
+    margin-bottom: 36px;
+  }
+  .highlight p {
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 1.65;
+    color: var(--dark);
+  }
+  .highlight strong { font-weight: 700; color: var(--black); }
+
+  /* ─── TIMELINE BAR ─── */
+  .timeline {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 48px;
+  }
+  .tl {
+    padding: 28px 32px;
+    border-right: 1px solid var(--border);
+  }
+  .tl:last-child { border-right: none; }
+  .tl-phase {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .tl.p1 .tl-phase { color: var(--phase1); }
+  .tl.p2 .tl-phase { color: var(--phase2); }
+  .tl.p3 .tl-phase { color: var(--phase3); }
+  .tl-title { font-size: 17px; font-weight: 700; color: var(--black); margin-bottom: 4px; }
+  .tl-sub   { font-size: 13px; color: var(--soft); }
+
+  /* ─── PRICING ─── */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .pricing-col {
+    background: var(--white);
+    padding: 40px 36px;
+  }
+  .pricing-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .pricing-col:nth-child(1) .pricing-tag { color: var(--phase1); }
+  .pricing-col:nth-child(2) .pricing-tag { color: var(--phase2); }
+  .pricing-col:nth-child(3) .pricing-tag { color: var(--phase3); }
+  .price-main {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: var(--black);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .price-sub {
+    font-size: 12px;
+    color: var(--soft);
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+  .pricing-items { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .pricing-items li {
+    font-size: 13px;
+    color: var(--mid);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.55;
+    font-weight: 400;
+  }
+  .pricing-items li span { flex-shrink: 0; font-weight: 700; }
+  .pricing-col:nth-child(1) .pricing-items span { color: var(--phase1); }
+  .pricing-col:nth-child(2) .pricing-items span { color: var(--phase2); }
+  .pricing-col:nth-child(3) .pricing-items span { color: var(--phase3); }
+
+  /* ─── PRINCIPLES ─── */
+  .principles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 28px;
+  }
+  .principle {
+    background: var(--white);
+    padding: 28px 32px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  .p-icon { font-size: 20px; flex-shrink: 0; }
+  .principle h4 { font-size: 14px; font-weight: 700; color: var(--black); margin-bottom: 6px; }
+  .principle p  { font-size: 13px; color: var(--mid); line-height: 1.6; font-weight: 300; }
+
+  /* ─── PILL ─── */
+  .pill-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .pill {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    color: var(--dark);
+    background: var(--light);
+  }
+
+  /* ─── TABLE ─── */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead tr { border-bottom: 2px solid var(--black); }
+  th {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--soft);
+    padding: 0 0 16px;
+    text-align: left;
+  }
+  th:not(:first-child) { padding-left: 24px; }
+  td {
+    padding: 18px 0;
+    color: var(--mid);
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.55;
+    font-weight: 400;
+  }
+  td:not(:first-child) { padding-left: 24px; }
+  td strong { color: var(--black); font-weight: 700; }
+  td em { color: var(--soft); font-style: normal; font-size: 12px; }
+
+  /* ─── SLIDE SPECIFIC ─── */
+
+  /* COVER */
+  #cover {
+    background: var(--white);
+    min-height: 100vh;
+    justify-content: flex-end;
+    padding-bottom: 100px;
+  }
+  .cover-top {
+    position: absolute;
+    top: 120px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .cover-badge {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--soft);
+  }
+  .cover-date {
+    font-size: 11px;
+    color: var(--soft);
+    letter-spacing: 0.05em;
+  }
+  .cover-main h1 {
+    font-size: clamp(72px, 10vw, 140px);
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--black);
+    margin-bottom: 0;
+  }
+  .cover-main h1 em {
+    font-style: normal;
+    color: var(--soft);
+  }
+  .cover-rule {
+    width: 100%;
+    height: 1px;
+    background: var(--border);
+    margin: 36px 0;
+  }
+  .cover-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .cover-sub {
+    max-width: 520px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--mid);
+    font-weight: 300;
+  }
+  .cover-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+  }
+  .cover-meta strong {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--black);
+  }
+  .cover-meta span {
+    font-size: 12px;
+    color: var(--soft);
+  }
+
+  /* CLOSING */
+  #closing {
+    background: var(--black);
+    color: var(--white);
+  }
+  #closing .label { color: rgba(255,255,255,0.4); }
+  #closing .label::before { background: rgba(255,255,255,0.4); }
+  #closing .h-lg { color: var(--white); }
+  #closing .body-lg { color: rgba(255,255,255,0.6); }
+  #closing .quote { border-color: rgba(255,255,255,0.2); }
+  #closing .quote p { color: rgba(255,255,255,0.85); }
+  #closing .quote p strong { color: var(--white); }
+  #closing .slide-num { color: rgba(255,255,255,0.15); }
+  #closing hr { border-color: rgba(255,255,255,0.12); }
+  .closing-stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 48px 0;
+  }
+  .cs-item {
+    background: rgba(255,255,255,0.04);
+    padding: 32px;
+    text-align: center;
+  }
+  .cs-big {
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: var(--white);
+    display: block;
+    margin-bottom: 8px;
+  }
+  .cs-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.06em;
+  }
+  .cta {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+  }
+  .cta strong { color: var(--white); }
+
+  /* Light slide variation */
+  .slide-light { background: var(--light); }
+
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-brand">DIVEROID <span>×</span> Spain</div>
+  <ul class="nav-links">
+    <li><a href="#context">Context</a></li>
+    <li><a href="#phase1">Phase 1</a></li>
+    <li><a href="#phase2">Phase 2</a></li>
+    <li><a href="#phase3">Phase 3</a></li>
+    <li><a href="#model">Model</a></li>
+    <li><a href="#closing">Close</a></li>
+  </ul>
+</nav>
+
+
+<!-- ══════════════════════════════════════════
+     01 — COVER
+══════════════════════════════════════════ -->
+<section class="slide" id="cover">
+
+  <div class="cover-top">
+    <div class="cover-badge">Strategic Partnership Proposal</div>
+    <div class="cover-date">April 2025 · Prepared for Jungil Kim, CEO & Founder</div>
+  </div>
+
+  <div class="cover-main">
+    <h1>DIVE<br>ROID<br><em>× Spain</em></h1>
+    <div class="cover-rule"></div>
+    <div class="cover-footer">
+      <p class="cover-sub">
+        A structured go-to-market partnership to validate, launch and scale DIVEROID in the Spanish market — and use Spain as the entry point into Europe.
+      </p>
+      <div class="cover-meta">
+        <strong>Prepared by</strong>
+        <span>Spanish Market Team</span>
+        <span style="margin-top:4px;">Decathlon Channel · Community · Distribution</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-num">01 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     02 — WHO WE ARE
+══════════════════════════════════════════ -->
+<section class="slide" id="context">
+
+  <div class="label">Starting Point</div>
+  <h2 class="h-lg">Two teams.<br>One shared goal.</h2>
+
+  <hr>
+
+  <div class="g2" style="margin-top:8px;">
+
+    <div>
+      <div class="card-label">DIVEROID — Korea</div>
+      <p class="body-md" style="margin-bottom:24px;">
+        A device that turns any smartphone into a full dive computer — underwater camera, real-time metrics, dive log, and integrated safety system. Founded in 2013 by Jungil Kim after witnessing a fatal diving accident caused by the lack of proper equipment.
+      </p>
+      <ul class="check-list">
+        <li>Global ambition, focused resources</li>
+        <li>Product ready — needs a strategic partner to enter Europe</li>
+        <li>Vision: make diving more accessible, safer, and digital</li>
+        <li>Strong technical DNA, mission-driven from day one</li>
+      </ul>
+      <div class="quote" style="margin-top:28px;">
+        <p>"We have the product. We need the right partner to enter the right market, the right way."</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="card-label">Spanish Market Team</div>
+      <p class="body-md" style="margin-bottom:24px;">
+        We specialize in market entry and demand creation for emerging sports and tech products. We launched pickleball as a category in Spain from zero. Today it's a fast-growing sport with thousands of active players across the country.
+      </p>
+      <ul class="check-list green">
+        <li>Direct access to Decathlon Spain's e-commerce channel</li>
+        <li>Experience building community and activating users</li>
+        <li>Proven methodology for new-to-market products</li>
+        <li>Cash-first model: service fee + variable. No stock risk</li>
+      </ul>
+      <div class="quote" style="margin-top:28px;">
+        <p>"<strong>We've done this before.</strong> We know how to turn an unknown product into a category."</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="slide-num">02 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     03 — THE MARKET
+══════════════════════════════════════════ -->
+<section class="slide slide-light" id="market">
+
+  <div class="label">The Opportunity</div>
+  <h2 class="h-lg">Spain. The right<br>market to start.</h2>
+
+  <hr>
+
+  <div class="g4" style="margin-bottom:56px;">
+    <div class="stat">
+      <span class="stat-num blue">5M+</span>
+      <span class="stat-label">Certified divers across Europe</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">#1</span>
+      <span class="stat-label">Spain in Mediterranean diving tourism</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num blue">1,500+</span>
+      <span class="stat-label">Active dive centers in Spain</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">€35B</span>
+      <span class="stat-label">Watersports market in Europe</span>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <div class="card-label">Why Spain First</div>
+      <ul class="check-list" style="margin-top:12px;">
+        <li>Large, active diving community with high tech adoption</li>
+        <li>Natural gateway to Southern Europe: Portugal, Italy, Greece, France</li>
+        <li>Decathlon presence as a mass distribution channel — already trusted</li>
+        <li>Strong outdoor / water lifestyle culture: the user already exists</li>
+        <li>Low digital-tech competition in the diving segment</li>
+        <li>Spanish language opens a parallel path to Latin America</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card-label">Target User Profile</div>
+      <ul class="check-list" style="margin-top:12px;">
+        <li>Recreational diver, 1–5 years of experience, wants to improve</li>
+        <li>Tech-savvy — uses smartphone for everything, wants data</li>
+        <li>Frustrated with expensive or disconnected equipment</li>
+        <li>Influenced by their instructor and local diving community</li>
+        <li>Willing to spend €100–400 for autonomy and safety</li>
+      </ul>
+      <div class="result" style="background:white;">
+        <h4>Product–Market Fit Signal</h4>
+        <ul>
+          <li>DIVEROID solves a real problem at a fair price</li>
+          <li>No clear direct competitor in the digital diving segment</li>
+          <li>Decathlon already has the traffic — we add the product</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-num">03 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     04 — OVERVIEW
+══════════════════════════════════════════ -->
+<section class="slide">
+
+  <div class="label">The Proposal</div>
+  <h2 class="h-lg">We're not a distributor.<br>We're your <span class="accent">market entry team.</span></h2>
+
+  <div class="quote blue" style="margin-top:40px;">
+    <p>"Before you scale, you need to validate. We can do it <strong>fast, low-risk,</strong> with access to a real market."</p>
+  </div>
+
+  <div class="g3" style="margin-top:8px;">
+    <div class="card">
+      <div class="card-label">What we bring</div>
+      <h3>Market Access</h3>
+      <p>Decathlon Spain channel (e-commerce + physical). Network of dive centers, instructors, and watersports retailers.</p>
+    </div>
+    <div class="card">
+      <div class="card-label">What we bring</div>
+      <h3>User Knowledge</h3>
+      <p>We know how to talk to the Spanish user, adapt the message, and create demand from scratch for a product they've never seen.</p>
+    </div>
+    <div class="card">
+      <div class="card-label">What we bring</div>
+      <h3>Zero-Risk Structure</h3>
+      <p>Service-based model. No stock purchase, no financial exposure. You keep control. We deliver execution and results.</p>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl p1">
+      <div class="tl-phase">Phase 1 · 0–2 months</div>
+      <div class="tl-title">Analysis & Validation</div>
+      <div class="tl-sub">Confirm product–market fit</div>
+    </div>
+    <div class="tl p2">
+      <div class="tl-phase">Phase 2 · 2–5 months</div>
+      <div class="tl-title">Market Entry</div>
+      <div class="tl-sub">Controlled launch</div>
+    </div>
+    <div class="tl p3">
+      <div class="tl-phase">Phase 3 · 5–12 months</div>
+      <div class="tl-title">Scale & Expand</div>
+      <div class="tl-sub">Growth and European expansion</div>
+    </div>
+  </div>
+
+  <div class="slide-num">04 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     05 — PHASE 1
+══════════════════════════════════════════ -->
+<section class="slide slide-light" id="phase1">
+
+  <div class="phase-tag p1"><span class="dot"></span>Phase 1 · 0–2 Months</div>
+  <h2 class="h-lg">Analysis &<br>Validation</h2>
+
+  <hr>
+
+  <div class="g2">
+    <div>
+      <p class="body-md" style="margin-bottom:28px;">
+        Before spending a single euro on marketing or logistics, we need to confirm the product fits the Spanish user. This phase gives us real answers — not assumptions — and a clear go / no-go recommendation backed by data.
+      </p>
+
+      <div class="card-label">What We Do</div>
+      <ul class="check-list" style="margin-top:12px;">
+        <li>Spanish market analysis: user profile, addressable size, purchase behavior, competitive pricing</li>
+        <li>First conversations with dive centers, certified instructors, and specialty retailers</li>
+        <li>Real product testing with selected early-tester divers</li>
+        <li>Collection of technical and user-experience feedback</li>
+        <li>Initial presentation to Decathlon Spain e-commerce buyer</li>
+        <li>Product–market fit evaluation: what works, what needs adapting</li>
+        <li>Validation report with clear go / adjust / no-go recommendation</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom:20px;">
+        <div class="card-label">What We Need from DIVEROID</div>
+        <h3>Requirements</h3>
+        <ul class="check-list" style="margin-top:8px;">
+          <li>3–5 product units for real testing (zero cost to us)</li>
+          <li>Product materials in English / Korean (we handle translation)</li>
+          <li>Technical support access during the testing period</li>
+          <li>Availability for 1–2 check-in calls per month</li>
+        </ul>
+      </div>
+
+      <div class="result">
+        <h4>Expected Outcomes · End of Phase 1</h4>
+        <ul>
+          <li>Clear validation: go / no-go with real market data</li>
+          <li>Spanish user insights: language, pricing, use patterns, objections</li>
+          <li>Documented market interest (dive centers + Decathlon)</li>
+          <li>Adaptation roadmap if adjustments are needed</li>
+          <li>Solid base to launch Phase 2 with confidence</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-num">05 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     06 — PHASE 2
+══════════════════════════════════════════ -->
+<section class="slide" id="phase2">
+
+  <div class="phase-tag p2"><span class="dot"></span>Phase 2 · 2–5 Months</div>
+  <h2 class="h-lg">Market Entry</h2>
+
+  <hr>
+
+  <div class="g2">
+    <div>
+      <p class="body-md" style="margin-bottom:28px;">
+        With validation in hand, we move to controlled execution. The right channels, the right message, adapted to the Spanish user — building real traction from day one without overcommitting resources.
+      </p>
+
+      <div class="card-label">What We Do</div>
+      <ul class="check-list" style="margin-top:12px;">
+        <li>Launch on Decathlon Spain e-commerce channel</li>
+        <li>Create digital presence: social media, brand storytelling adapted for the Spanish market</li>
+        <li>Build a local landing page in Spanish with market-specific messaging</li>
+        <li>Coordinate basic app translation to Spanish + UX adjustments if needed</li>
+        <li>Partner with dive centers as demonstration and activation points</li>
+        <li>Activate early adopters — influential divers within local communities</li>
+        <li>Generate first reviews, content, and social proof in Spanish</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom:20px; border-color: #c8e6d8;">
+        <div class="card-label" style="color:var(--phase2);">Priority Channels</div>
+        <h3>Where We'll Be Active</h3>
+        <div class="pill-wrap">
+          <span class="pill">Decathlon e-commerce</span>
+          <span class="pill">Instagram / TikTok</span>
+          <span class="pill">Partner Dive Centers</span>
+          <span class="pill">Local Landing Page</span>
+          <span class="pill">YouTube Content</span>
+          <span class="pill">Diving Communities</span>
+          <span class="pill">WhatsApp Groups</span>
+        </div>
+      </div>
+
+      <div class="result">
+        <h4>Expected Outcomes · End of Phase 2</h4>
+        <ul>
+          <li>Product visible and purchasable in the Spanish market</li>
+          <li>50–200 real first users with data, feedback, and testimonials</li>
+          <li>Active digital presence in Spanish</li>
+          <li>Established distribution foundation ready to scale</li>
+          <li>First real conversion metrics to guide Phase 3</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-num">06 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     07 — PHASE 3
+══════════════════════════════════════════ -->
+<section class="slide slide-light" id="phase3">
+
+  <div class="phase-tag p3"><span class="dot"></span>Phase 3 · 5–12 Months</div>
+  <h2 class="h-lg">Scale &<br>Expansion</h2>
+
+  <hr>
+
+  <div class="g3">
+    <div>
+      <div class="card-label" style="color:var(--phase3);">Commercial Activation</div>
+      <ul class="check-list orange" style="margin-top:12px;">
+        <li>Full sales activation across all active channels</li>
+        <li>Conversion funnel optimization based on real data</li>
+        <li>Expand to additional e-commerce platforms (Amazon ES, specialty retailers)</li>
+        <li>First steps into physical retail</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="card-label" style="color:var(--phase3);">Community & Partners</div>
+      <ul class="check-list orange" style="margin-top:12px;">
+        <li>Network of partner dive centers across all of Spain</li>
+        <li>Collaborations with dive resorts and active tourism (Canary Islands, Balearics, Mediterranean)</li>
+        <li>Ambassador program: instructors and influential divers</li>
+        <li>Events and product demos at key diving locations</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="card-label" style="color:var(--phase3);">Marketing & Growth</div>
+      <ul class="check-list orange" style="margin-top:12px;">
+        <li>Influencer campaigns in diving and watersports niche</li>
+        <li>User-generated content (UGC) as an organic growth engine</li>
+        <li>Evaluation of expansion to Portugal, Italy, France</li>
+        <li>Replicable playbook for other European markets</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="result" style="background:white; border-left: 3px solid var(--phase3);">
+    <h4>Expected Outcomes · End of Phase 3</h4>
+    <ul style="display:grid; grid-template-columns:1fr 1fr; gap:8px 48px;">
+      <li>Consistent and predictable sales in Spain</li>
+      <li>DIVEROID brand positioned in the European market</li>
+      <li>Active distribution network (channel, partners, community)</li>
+      <li>Data and learnings ready to replicate in other markets</li>
+      <li>Preparation for European expansion without starting from zero</li>
+      <li>Consolidated and scalable partnership model</li>
+    </ul>
+  </div>
+
+  <div class="slide-num">07 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     08 — COLLABORATION MODEL
+══════════════════════════════════════════ -->
+<section class="slide" id="model">
+
+  <div class="label">Collaboration Model</div>
+  <h2 class="h-lg">Clear, fair,<br>and <span class="accent">zero-risk</span> for both sides.</h2>
+
+  <hr>
+
+  <div class="pricing-grid">
+    <div class="pricing-col">
+      <div class="pricing-tag">Phase 1 · Validation</div>
+      <div class="price-main">€3–5K</div>
+      <div class="price-sub">per month · 0–2 months<br>or €6,000–8,000 as a fixed pilot project</div>
+      <ul class="pricing-items">
+        <li><span>—</span>Spanish market analysis</li>
+        <li><span>—</span>Contacts with centers, instructors & Decathlon</li>
+        <li><span>—</span>Real product testing with early users</li>
+        <li><span>—</span>Validation report with recommendations</li>
+        <li><span>—</span>Test units provided by DIVEROID</li>
+      </ul>
+    </div>
+
+    <div class="pricing-col">
+      <div class="pricing-tag">Phase 2 · Market Entry</div>
+      <div class="price-main">€4–6K</div>
+      <div class="price-sub">per month · 2–5 months<br>or hybrid fee + variable model</div>
+      <ul class="pricing-items">
+        <li><span>—</span>Decathlon e-commerce channel management</li>
+        <li><span>—</span>Digital presence creation and content</li>
+        <li><span>—</span>Landing page and market adaptation</li>
+        <li><span>—</span>Early adopter and partner activation</li>
+        <li><span>—</span>Monthly reporting on metrics & learnings</li>
+      </ul>
+    </div>
+
+    <div class="pricing-col">
+      <div class="pricing-tag">Phase 3 · Scale</div>
+      <div class="price-main">10–20%</div>
+      <div class="price-sub">revenue share on sales<br>+ milestone bonuses as agreed</div>
+      <ul class="pricing-items">
+        <li><span>—</span>Full sales and community activation</li>
+        <li><span>—</span>Partner and distribution management</li>
+        <li><span>—</span>Performance marketing and content</li>
+        <li><span>—</span>Expansion to new channels and markets</li>
+        <li><span>—</span>Possible formal distribution agreement</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="principles">
+    <div class="principle">
+      <div class="p-icon">🛡️</div>
+      <div>
+        <h4>No Financial Risk</h4>
+        <p>We don't buy stock. We don't take on inventory risk. The model is service and results based.</p>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-icon">🔓</div>
+      <div>
+        <h4>No Initial Exclusivity</h4>
+        <p>We work as a partner, not an exclusive distributor. If it works, we formalize. If not, you keep full flexibility.</p>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-icon">🎯</div>
+      <div>
+        <h4>Validate Before Scaling</h4>
+        <p>Each phase has clear objectives. We don't move forward without confirming it's working.</p>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="p-icon">📊</div>
+      <div>
+        <h4>Flexibility & Learning</h4>
+        <p>The model evolves with results. We adjust based on what the market actually tells us.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide-num">08 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     09 — WHY US
+══════════════════════════════════════════ -->
+<section class="slide slide-light">
+
+  <div class="label">Why This Team</div>
+  <h2 class="h-lg">We've done this before.<br>With a different product.</h2>
+
+  <hr>
+
+  <div class="highlight">
+    <p>Pickleball didn't exist as a category in Spain three years ago. Today it has thousands of active players, established brands, and tournaments nationwide. <strong>We helped build that from zero.</strong> DIVEROID can be the next story.</p>
+  </div>
+
+  <div class="g2">
+    <div>
+      <div class="card-label">Our Approach — What's Different</div>
+      <ul class="check-list" style="margin-top:12px;">
+        <li>We understand products that require market education — not just distribution</li>
+        <li>We know how to talk to dive centers, instructors, and sports communities</li>
+        <li>We have a direct relationship with the Decathlon Spain buying team</li>
+        <li>We build demand from scratch — we don't sell where demand already exists</li>
+        <li>We work data-first: every action generates measurable learning</li>
+        <li>We execute fast — less meetings, more ground covered</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card-label">What We Understand About DIVEROID</div>
+      <ul class="check-list green" style="margin-top:12px;">
+        <li>The product has a genuine mission — it's not a gadget for gadget's sake</li>
+        <li>The target user already exists — we just need to find them and speak their language</li>
+        <li>The barrier isn't price, it's product awareness</li>
+        <li>Decathlon is the perfect channel to reach the recreational diver</li>
+        <li>Content and community drive growth — not paid advertising alone</li>
+        <li>Southern Europe is the right entry point: climate, culture, sea access</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="slide-num">09 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     10 — EXECUTIVE SUMMARY
+══════════════════════════════════════════ -->
+<section class="slide">
+
+  <div class="label">Summary</div>
+  <h2 class="h-lg">Everything on<br>one page.</h2>
+
+  <hr>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Phase</th>
+        <th>Duration</th>
+        <th>Objective</th>
+        <th>Key Deliverables</th>
+        <th>Investment</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong style="color:var(--phase1);">Phase 1 · Validation</strong></td>
+        <td>0–2 months</td>
+        <td>Confirm product–market fit in Spain</td>
+        <td>Validation report, real user feedback, documented Decathlon interest</td>
+        <td><strong>€3–5K / month</strong><br><em>or €6–8K fixed pilot</em></td>
+      </tr>
+      <tr>
+        <td><strong style="color:var(--phase2);">Phase 2 · Entry</strong></td>
+        <td>2–5 months</td>
+        <td>Controlled launch in the Spanish market</td>
+        <td>Active channel, digital presence, 50–200 real users, conversion metrics</td>
+        <td><strong>€4–6K / month</strong><br><em>or hybrid model</em></td>
+      </tr>
+      <tr>
+        <td><strong style="color:var(--phase3);">Phase 3 · Scale</strong></td>
+        <td>5–12 months</td>
+        <td>Growth, partners and European expansion</td>
+        <td>Consistent sales, partner network, replicable playbook</td>
+        <td><strong>10–20% rev. share</strong><br><em>+ milestone bonuses</em></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="g3" style="margin-top:40px;">
+    <div class="card">
+      <div class="card-label">Essential Condition</div>
+      <h3>Product Units</h3>
+      <p>We need 3–5 devices for real testing. No stock purchase, no cost to us. We return them or report results.</p>
+    </div>
+    <div class="card">
+      <div class="card-label">What We Don't Ask For</div>
+      <h3>No Exclusivity</h3>
+      <p>We don't request exclusivity at this stage. We want to demonstrate value first. If it works, we formalize a broader agreement.</p>
+    </div>
+    <div class="card">
+      <div class="card-label">Our Commitment</div>
+      <h3>Full Transparency</h3>
+      <p>Monthly reports. Agreed KPIs. If we don't hit the validation objectives, we say so clearly and adjust together.</p>
+    </div>
+  </div>
+
+  <div class="slide-num">10 / 11</div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     11 — CLOSING
+══════════════════════════════════════════ -->
+<section class="slide" id="closing">
+
+  <div class="label">Next Step</div>
+  <h2 class="h-lg" style="color:white;">Spain as the lab.<br>Europe as the destination.</h2>
+
+  <div class="quote" style="margin-top:40px; border-color:rgba(255,255,255,0.25);">
+    <p style="color:rgba(255,255,255,0.85);">Jungil, <strong style="color:white;">your product makes sense.</strong> We have the market, the channel, and the methodology. The question isn't whether DIVEROID can work in Spain — it's when we want to start.</p>
+  </div>
+
+  <div class="closing-stats">
+    <div class="cs-item">
+      <span class="cs-big">2</span>
+      <span class="cs-label">months to validate</span>
+    </div>
+    <div class="cs-item">
+      <span class="cs-big">0</span>
+      <span class="cs-label">financial risk upfront</span>
+    </div>
+    <div class="cs-item">
+      <span class="cs-big">1</span>
+      <span class="cs-label">market → all of Europe</span>
+    </div>
+  </div>
+
+  <div class="cta">
+    Proposed next step: <strong>alignment call within the next 7 days</strong> — agree on structure, conditions and test units.
+  </div>
+
+  <div class="slide-num">11 / 11</div>
+</section>
+
+
+</body>
+</html>
